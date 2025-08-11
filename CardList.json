@@ -1,0 +1,18 @@
+{
+  "BS1-001": {
+    "id": "BS1-001",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Goblin Cookie",
+        "type": "Cookie",
+        "cost": "1",
+        "image": "https://assets.cookierunbraverse.com/braverse/images/card_webp/card/en/BS1_001.png.webp?v=08110534",
+        "isHorizontal": false
+      }
+    },
+    "name": "Goblin Cookie",
+    "type": "Cookie",
+    "cost": "1"
+  }
+}
